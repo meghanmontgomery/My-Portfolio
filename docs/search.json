@@ -302,14 +302,14 @@
     "href": "index.html",
     "title": "about me",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "I’m Meghan Montgomery, an accounting student at BYU–Idaho with an emphasis in data science."
   },
   {
     "objectID": "index.html#title-2-header",
     "href": "index.html#title-2-header",
     "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
+    "section": "Title 2 Header",
+    "text": "Title 2 Header\nMarkDown Basics"
   },
   {
     "objectID": "Machine_Learning/project2.html",
